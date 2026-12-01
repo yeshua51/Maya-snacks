@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maya' Snacks | Barra de snacks para bodas y fiestas en Guadalajara</title>
+<meta name="description" content="Barra de snacks para bodas, XV años, fiestas infantiles y eventos en Guadalajara, Zapopan, Tlaquepaque, Tonalá y Tlajomulco. Reserva la tuya.">
+<meta name="theme-color" content="#faf7f2">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#faf7f2;--sand:#f1e9dc;--ink:#2a221b;--gold:#a9772f;--gold2:#c9a25a;--line:#e2d6c3;--wa:#1faa59}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,h3,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05}
+.logo{font-size:30px;letter-spacing:1px;text-decoration:none;color:var(--gold);display:inline-flex;flex-direction:column;align-items:center;line-height:1}
+.logo small{font:600 9px Montserrat,sans-serif;letter-spacing:4px;color:var(--gold);display:flex;align-items:center;gap:6px;margin-top:3px}
+.logo small:before,.logo small:after{content:"";width:16px;height:1px;background:var(--gold)}
+header{position:sticky;top:0;z-index:5;background:#faf7f2ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+nav{display:flex;align-items:center;gap:22px}
+nav a{font-size:13px;font-weight:500;letter-spacing:1px;text-transform:uppercase;text-decoration:none}
+.btn{display:inline-block;background:var(--gold);color:#fff;font:600 13px Montserrat,sans-serif;letter-spacing:1.5px;text-transform:uppercase;padding:15px 30px;text-decoration:none;border:1px solid var(--gold);cursor:pointer;transition:.2s}
+.btn:hover{background:#8c6222}
+.btn.ghost{background:transparent;color:var(--gold)}
+.btn.ghost:hover{background:var(--gold);color:#fff}
+.btn.wa{background:var(--wa);border-color:var(--wa)}
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.eyebrow{font-size:12px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:16px}
+.hero h1{font-size:clamp(44px,7vw,84px);margin-bottom:20px}
+.hero h1 em{color:var(--gold);font-weight:500}
+.hero p{max-width:44ch;margin-bottom:30px;color:#5a4d40}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:200px 200px 6px 6px}
+section{padding:80px 0}
+.alt{background:var(--sand)}
+h2{font-size:clamp(36px,5.5vw,58px);text-align:center;margin-bottom:10px}
+.sub{text-align:center;color:#6b5c4c;margin:0 auto 44px;max-width:52ch}
+.orn{display:block;width:60px;height:1px;background:var(--gold);margin:0 auto 20px}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.events div{border:1px solid var(--line);background:#fff;padding:26px 14px;text-align:center;font-family:"Cormorant Garamond",serif;font-size:24px;font-weight:600}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.pack{background:#fff;border:1px solid var(--line);padding:34px 26px;text-align:center;position:relative}
+.pack.top{border-color:var(--gold);box-shadow:0 10px 30px #a9772f22}
+.pack .tag{position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--gold);color:#fff;font-size:11px;letter-spacing:2px;padding:4px 14px;text-transform:uppercase}
+.pack h3{font-size:32px}
+.pack .for{font-size:13px;color:#7a6a58;margin:4px 0 12px}
+.pack .p{font-family:"Cormorant Garamond",serif;font-size:50px;font-weight:700;color:var(--gold);line-height:1}
+.pack ul{list-style:none;padding:0;margin:18px 0 22px;font-size:14px}
+.pack li{padding:7px 0;border-top:1px solid var(--line)}
+.menu{display:grid;grid-template-columns:1fr 1fr;gap:6px 48px;max-width:820px;margin:0 auto}
+.menu div{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px dotted var(--gold2)}
+.menu b{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--gold)}
+.menu span small{display:block;font-size:12px;color:#7a6a58}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px;text-align:center}
+.steps b{display:block;font-family:"Cormorant Garamond",serif;font-size:58px;color:var(--gold);line-height:1}
+.steps h3{font-size:26px;margin:6px 0}
+.gal{columns:3 220px;column-gap:12px}
+.gal img{width:100%;display:block;margin-bottom:12px;border-radius:4px;break-inside:avoid}
+form{display:grid;gap:16px;max-width:680px;margin:0 auto;background:#fff;border:1px solid var(--line);padding:32px}
+label{display:grid;gap:6px;font-size:13px;font-weight:600;letter-spacing:.5px}
+input,select,textarea{font:500 16px Montserrat,sans-serif;padding:13px;background:var(--cream);color:var(--ink);border:1px solid var(--line);border-radius:0;width:100%}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+fieldset{border:1px solid var(--line);padding:14px}
+legend{padding:0 8px;font-size:13px;font-weight:600}
+.opt{display:flex;gap:10px;align-items:center;font-weight:500;padding:5px 0}
+.opt input{width:auto}
+.opt span:last-child{margin-left:auto;color:var(--gold);font-weight:600}
+.total{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--gold);padding-top:14px;font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:700}
+.total small{font:500 12px Montserrat;color:#7a6a58;display:block}
+.pay{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:900px;margin:0 auto}
+.pay div{background:#fff;border:1px solid var(--line);padding:22px;font-size:14px}
+.pay h3{font-size:24px;color:var(--gold);margin-bottom:4px}
+footer{background:var(--ink);color:#d9cdbb;padding:56px 0 100px;text-align:center}
+footer .logo{color:var(--gold2)}footer .logo small{color:var(--gold2)}footer .logo small:before,footer .logo small:after{background:var(--gold2)}
+footer p{margin:14px 0}
+footer a{color:#fff}
+.soc{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:18px}
+.soc a{border:1px solid var(--gold2);padding:10px 22px;text-decoration:none;font-size:13px;letter-spacing:1.5px;text-transform:uppercase}
+.fab{position:fixed;right:16px;bottom:16px;z-index:6;background:var(--wa);color:#fff;font-weight:600;padding:14px 20px;border-radius:40px;text-decoration:none;box-shadow:0 4px 18px #0004}
+@media(max-width:800px){.hero .wrap{grid-template-columns:1fr}.hero img{aspect-ratio:1/1;border-radius:200px 200px 6px 6px}.menu,.g2{grid-template-columns:1fr}nav a:not(.keep){display:none}section{padding:60px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="logo" href="#inicio" aria-label="Maya' Snacks">MAYA’<small>SNACKS</small></a>
+  <nav><a href="#paquetes">Paquetes</a><a href="#menu">Menú</a><a href="#galeria">Galería</a><a class="btn keep" href="#reservar" style="padding:11px 20px">Reservar</a></nav>
+</div></header>
+
+<main id="inicio">
+<div class="hero"><div class="wrap">
+  <div>
+    <div class="eyebrow">Guadalajara y zona metropolitana</div>
+    <h1>Snacks que hacen <em>inolvidable</em> tu evento</h1>
+    <p>Barras de snacks con estilo para bodas, XV años, fiestas infantiles y eventos. Nosotros llevamos todo: la barra, los vasitos y el servicio.</p>
+    <div class="cta"><a class="btn" href="#reservar">Reserva la tuya</a><a class="btn ghost" href="#paquetes">Ver paquetes</a></div>
+  </div>
+  <img src="img/f1.jpg" alt="Barra de snacks Maya' Snacks con gomitas, papas y botanas preparadas">
+</div></div>
+
+<section class="alt"><div class="wrap">
+  <h2>Para cada celebración</h2><span class="orn"></span>
+  <p class="sub">Adaptamos la barra al tamaño y al estilo de tu evento.</p>
+  <div class="events"><div>Bodas</div><div>XV años</div><div>Fiestas infantiles</div><div>Cumpleaños</div><div>Graduaciones</div><div>Eventos de empresa</div></div>
+</div></section>
+
+<section id="paquetes"><div class="wrap">
+  <h2>Paquetes</h2><span class="orn"></span>
+  <p class="sub">Elige el que mejor se acomode a tu evento. ¿Más invitados? Te cotizamos a tu medida.</p>
+  <div class="grid3" id="packs"></div>
+</div></section>
+
+<section class="alt" id="menu"><div class="wrap">
+  <h2>Nuestros snacks</h2><span class="orn"></span>
+  <p class="sub">Todo se sirve en vasitos con nuestra marca. Mezcla tus favoritos.</p>
+  <div class="menu" id="menuList"></div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Así de fácil</h2><span class="orn"></span>
+  <div class="steps" style="margin-top:36px">
+    <div><b>1</b><h3>Reserva</h3><p>Llena el formulario y te contactamos por WhatsApp.</p></div>
+    <div><b>2</b><h3>Aparta tu fecha</h3><p>Con un anticipo aseguramos tu evento.</p></div>
+    <div><b>3</b><h3>Disfruta</h3><p>Llegamos, instalamos la barra y atendemos a tus invitados.</p></div>
+  </div>
+</div></section>
+
+<section class="alt" id="galeria"><div class="wrap">
+  <h2>Nuestro trabajo</h2><span class="orn"></span>
+  <p class="sub">Momentos reales en eventos de Guadalajara.</p>
+  <div class="gal" id="gal"></div>
+  <p style="text-align:center;margin-top:28px"><a class="btn ghost" id="tt1" href="#" target="_blank" rel="noopener">Ver más en TikTok</a></p>
+</div></section>
+
+<section id="reservar"><div class="wrap">
+  <h2>Reserva tu evento</h2><span class="orn"></span>
+  <p class="sub">Cuéntanos de tu evento y te respondemos por WhatsApp con disponibilidad y cotización final.</p>
+  <form id="f" novalidate>
+    <div class="g2">
+      <label>Nombre<input id="nombre" autocomplete="name" required></label>
+      <label>Tu WhatsApp<input id="tel" type="tel" autocomplete="tel" placeholder="33 1234 5678" required></label>
+    </div>
+    <div class="g2">
+      <label>Tipo de evento<select id="tipo"><option>Boda</option><option>XV años</option><option>Fiesta infantil</option><option>Cumpleaños</option><option>Graduación</option><option>Evento de empresa</option><option>Otro</option></select></label>
+      <label>Número de invitados<input id="inv" type="number" min="1" placeholder="Ej. 60"></label>
+    </div>
+    <div class="g2">
+      <label>Fecha<input id="fecha" type="date"></label>
+      <label>Hora de inicio<input id="hora" type="time"></label>
+    </div>
+    <label>Lugar del evento (salón, colonia, municipio)<input id="lugar"></label>
+    <label>Paquete<select id="paq"></select></label>
+    <fieldset><legend>Extras</legend><div id="extras"></div></fieldset>
+    <label>Comentarios<textarea id="msg" rows="3" placeholder="Colores, nombres para los vasitos, alergias..."></textarea></label>
+    <div class="total"><span>Total estimado<small>Cotización final al confirmar</small></span><span id="tot">$0</span></div>
+    <button class="btn wa" type="submit">Reservar por WhatsApp</button>
+    <a class="btn ghost" id="mail" href="#" style="text-align:center">O enviar por correo</a>
+  </form>
+</div></section>
+
+<section class="alt"><div class="wrap">
+  <h2>Formas de pago</h2><span class="orn"></span>
+  <p class="sub">Apartas tu fecha con un anticipo del <b id="antPct"></b> y liquidas el día del evento.</p>
+  <div class="pay">
+    <div><h3>Transferencia</h3>Banco: <b id="banco"></b><br>CLABE: <b id="clabe"></b><br>Titular: <b id="titular"></b></div>
+    <div><h3>Tarjeta</h3>Débito o crédito con link de pago. <a id="linkpago" href="#"><b>Pagar en línea</b></a></div>
+    <div><h3>Efectivo</h3>Anticipo y liquidación en efectivo, con recibo.</div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <a class="logo" href="#inicio">MAYA’<small>SNACKS</small></a>
+  <p>Barras de snacks para eventos en Guadalajara, Zapopan, Tlaquepaque, Tonalá y Tlajomulco.</p>
+  <p>WhatsApp: <a id="fwa" href="#"></a> &nbsp;·&nbsp; <a id="fmail" href="#"></a></p>
+  <div class="soc"><a id="tt2" href="#" target="_blank" rel="noopener">TikTok</a><a id="wa2" href="#" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></footer>
+<a class="fab" id="fab" href="#" target="_blank" rel="noopener">WhatsApp</a>
+
+<script>
+/* ====== EDITA SOLO ESTA SECCIÓN (precios y datos de ejemplo) ====== */
+const CONFIG={
+  whatsapp:"523300000000",            // <-- TU NÚMERO: 52 + 10 dígitos, sin + ni espacios
+  whatsappTexto:"+52 33 0000 0000",   // <-- cómo se verá en la página
+  email:"contacto@tudominio.com",     // <-- TU CORREO
+  tiktok:"https://www.tiktok.com/@maya_snacksgdl",
+  anticipo:"50%",
+  banco:"TU BANCO", clabe:"000000000000000000", titular:"TU NOMBRE COMPLETO",
+  linkPago:"https://link.mercadopago.com.mx/TU-LINK"
+};
+const PAQUETES=[
+  {n:"Íntimo",inv:"Hasta 30 invitados",p:2800,inc:["Barra decorada con tu estilo","3 snacks a elegir","Vasitos con nuestra marca","2 horas de servicio"]},
+  {n:"Clásico",inv:"Hasta 60 invitados",p:4800,top:1,inc:["Barra decorada con tu estilo","5 snacks a elegir","Vasitos con nuestra marca","3 horas de servicio","1 persona de atención"]},
+  {n:"Elegante",inv:"Hasta 100 invitados",p:7500,inc:["Barra doble decorada","7 snacks a elegir","Vasitos con nombre o fecha","3 horas de servicio","2 personas de atención"]}
+];
+const MENU=[
+  ["Gomitas surtidas","Ositos, aros de durazno y tiburones","$45"],
+  ["Gomitas enchiladas","Con chamoy y Tajín","$50"],
+  ["Pepino, jícama y zanahoria","Con limón, chamoy y Tajín","$50"],
+  ["Cacahuates y botana mixta","Japoneses, chicharrones y más","$45"],
+  ["Papas y totopos preparados","Con salsas y limón","$55"],
+  ["Duritos y churritos locos","Con salsas, Tajín y chamoy","$55"],
+  ["Rueditas enchiladas","Dulces y picosas","$50"],
+  ["Vaso Maya’ especial","La mezcla de la casa","$70"]
+];
+const EXTRAS=[
+  ["Fuego frío (chispas) en los vasitos",250],
+  ["Vasitos con nombre o fecha",300],
+  ["Persona de atención adicional",400],
+  ["Hora extra de servicio",500]
+];
+const FOTOS=8;
+/* ================================================================= */
+const $=id=>document.getElementById(id), mx=n=>"$"+n.toLocaleString("es-MX");
+const wa=t=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(t)}`;
+$("packs").innerHTML=PAQUETES.map(k=>`<div class="pack${k.top?" top":""}">${k.top?'<span class="tag">Más pedido</span>':""}<h3>${k.n}</h3><div class="for">${k.inv}</div><div class="p">${mx(k.p)}</div><ul>${k.inc.map(i=>`<li>${i}</li>`).join("")}</ul><a class="btn${k.top?"":" ghost"}" href="#reservar" data-p="${k.n}">Reservar</a></div>`).join("");
+$("menuList").innerHTML=MENU.map(m=>`<div><span>${m[0]}<small>${m[1]}</small></span><b>${m[2]}</b></div>`).join("");
+$("gal").innerHTML=Array.from({length:FOTOS},(_,i)=>`<img src="img/f${i+1}.jpg" alt="Maya’ Snacks en un evento en Guadalajara" loading="lazy">`).join("");
+$("paq").innerHTML=PAQUETES.map(k=>`<option value="${k.p}|${k.n}">${k.n} (${k.inv.toLowerCase()}), ${mx(k.p)}</option>`).join("")+'<option value="0|A mi medida">Evento grande, cotizar a mi medida</option>';
+$("extras").innerHTML=EXTRAS.map(e=>`<label class="opt"><input type="checkbox" data-p="${e[1]}" value="${e[0]}"><span>${e[0]}</span><span>${mx(e[1])}</span></label>`).join("");
+document.querySelectorAll("[data-p]").forEach(a=>{if(a.tagName==="A")a.addEventListener("click",()=>{[...$("paq").options].forEach((o,i)=>{if(o.value.endsWith("|"+a.dataset.p))$("paq").selectedIndex=i});calc()})});
+$("fab").href=wa("Hola, quiero información sobre una barra de snacks para mi evento.");
+$("wa2").href=$("fab").href;$("fwa").href=$("fab").href;$("fwa").textContent=CONFIG.whatsappTexto;
+$("fmail").href="mailto:"+CONFIG.email;$("fmail").textContent=CONFIG.email;
+$("tt1").href=$("tt2").href=CONFIG.tiktok;
+$("antPct").textContent=CONFIG.anticipo;$("banco").textContent=CONFIG.banco;$("clabe").textContent=CONFIG.clabe;$("titular").textContent=CONFIG.titular;$("linkpago").href=CONFIG.linkPago;
+$("fecha").min=new Date().toISOString().slice(0,10);
+const f=$("f");
+function calc(){
+  const [p,n]=$("paq").value.split("|");let t=+p;const ex=[];
+  f.querySelectorAll("input[type=checkbox]:checked").forEach(c=>{t+=+c.dataset.p;ex.push(c.value)});
+  $("tot").textContent=+p?mx(t):"A cotizar";
+  return `Hola, quiero reservar con Maya’ Snacks:\n\nNombre: ${$("nombre").value}\nTel: ${$("tel").value}\nEvento: ${$("tipo").value}\nInvitados: ${$("inv").value||"por definir"}\nFecha: ${$("fecha").value||"por definir"} ${$("hora").value}\nLugar: ${$("lugar").value}\nPaquete: ${n}\nExtras: ${ex.join(", ")||"ninguno"}\nComentarios: ${$("msg").value||"-"}\nTotal estimado: ${$("tot").textContent}`;
+}
+f.addEventListener("input",calc);calc();
+f.addEventListener("submit",e=>{e.preventDefault();
+  if(!$("nombre").value.trim()||!$("tel").value.trim()){alert("Escribe tu nombre y tu WhatsApp para continuar.");return}
+  window.open(wa(calc()),"_blank")});
+$("mail").addEventListener("click",e=>{e.preventDefault();location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent("Reserva de evento")}&body=${encodeURIComponent(calc())}`});
+if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{});
+</script>
+</body>
+</html>
